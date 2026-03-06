@@ -10,4 +10,5 @@ import Combine
 
 protocol AuthServiceProtocol {
     func login(phoneNumber: String) -> AnyPublisher<Void, Error>
+    func verifyOTP(phoneNumber: String, code: String) -> AnyPublisher<Void, Error>
 }

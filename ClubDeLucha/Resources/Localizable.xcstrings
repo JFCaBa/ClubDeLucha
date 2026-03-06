@@ -251,6 +251,9 @@
         }
       }
     },
+    "No upcoming fights scheduled." : {
+
+    },
     "Notifications" : {
       "localizations" : {
         "es" : {
@@ -378,6 +381,9 @@
         }
       }
     },
+    "Secure Payment" : {
+
+    },
     "Settings" : {
       "localizations" : {
         "es" : {
@@ -441,6 +447,12 @@
           }
         }
       }
+    },
+    "Upcoming Fights" : {
+
+    },
+    "Verify" : {
+
     },
     "Wed" : {
       "extractionState" : "manual",

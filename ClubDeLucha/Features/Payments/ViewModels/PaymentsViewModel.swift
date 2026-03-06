@@ -14,6 +14,14 @@ final class PaymentsViewModel: ObservableObject {
     @Published private(set) var subscription: Subscription?
     @Published private(set) var isLoading = false
     @Published var error: String?
+    @Published var paymentInfo: RedsysPaymentInfo?
+    @Published var showPaymentSheet = false
+    
+    private let apiService: APIServiceProtocol
+    
+    init(apiService: APIServiceProtocol = DependencyContainer.shared.makeAPIService()) {
+        self.apiService = apiService
+    }
     
     func fetchSubscription() async {
         isLoading = true
@@ -30,9 +38,15 @@ final class PaymentsViewModel: ObservableObject {
     
     func handlePayment() async {
         isLoading = true
-        defer { isLoading = false }
+        error = nil
         
-        // Simulate payment process
-        try? await Task.sleep(nanoseconds: 2 * 1_000_000_000)
+        do {
+            paymentInfo = try await apiService.request(.initiateMonthlyFee)
+            showPaymentSheet = true
+        } catch {
+            self.error = error.localizedDescription
+        }
+        
+        isLoading = false
     }
 }

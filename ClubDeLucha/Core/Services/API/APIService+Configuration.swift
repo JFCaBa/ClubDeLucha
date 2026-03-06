@@ -15,7 +15,7 @@ extension APIService {
         
         static var development: APIConfiguration {
             .init(
-                baseURL: URL(string: "https://dev.api.clubdelucha.com")!,
+                baseURL: URL(string: "http://localhost:8000/api")!,
                 defaultHeaders: [
                     "Content-Type": "application/json",
                     "Accept": "application/json"

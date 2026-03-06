@@ -8,7 +8,7 @@
 
 import Foundation
 
-struct Notification: Identifiable {
+struct Notification: Identifiable, Codable {
     let id: String
     let title: String
     let message: String
@@ -16,7 +16,7 @@ struct Notification: Identifiable {
     let type: NotificationType
     var isRead: Bool
     
-    enum NotificationType {
+    enum NotificationType: String, Codable {
         case training
         case fight
         case system

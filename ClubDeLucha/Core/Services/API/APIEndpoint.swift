@@ -18,83 +18,94 @@ enum APIEndpoint: Endpoint {
     
     case trainings(date: Date)
     case training(id: String)
-    case createTraining(Training)
-    case updateTraining(Training)
+    case createTraining
+    case updateTraining(id: String)
     case deleteTraining(id: String)
     
     case fights
     case fight(id: String)
-    case createFight(Fight)
-    case updateFight(Fight)
+    case createFight
+    case updateFight(id: String)
     case deleteFight(id: String)
     
     case profile
-    case updateProfile(Profile)
+    case updateProfile
     case uploadProfileImage(Data)
+    
+    case initiateMonthlyFee
     
     case notifications
     case markNotificationRead(id: String)
+    case deleteNotification(id: String)
+    case registerDeviceToken(String)
     
     case qrCode
     
     var path: String {
         switch self {
         case .login:
-            return "/auth/login"
+            return "auth/login"
         case .verifyOTP:
-            return "/auth/verify"
+            return "auth/verify"
         case .refreshToken:
-            return "/auth/refresh"
+            return "auth/refresh"
             
         case .fetchQRCode:
-            return "/qr/generate"
+            return "qr/generate"
             
         case .trainings:
-            return "/trainings"
+            return "trainings"
         case .training(let id):
-            return "/trainings/\(id)"
+            return "trainings/\(id)"
         case .createTraining:
-            return "/trainings"
-        case .updateTraining:
-            return "/trainings"
+            return "trainings"
+        case .updateTraining(let id):
+            return "trainings/\(id)"
         case .deleteTraining(let id):
-            return "/trainings/\(id)"
+            return "trainings/\(id)"
             
         case .fights:
-            return "/fights"
+            return "fights"
         case .fight(let id):
-            return "/fights/\(id)"
+            return "fights/\(id)"
         case .createFight:
-            return "/fights"
-        case .updateFight:
-            return "/fights"
+            return "fights"
+        case .updateFight(let id):
+            return "fights/\(id)"
         case .deleteFight(let id):
-            return "/fights/\(id)"
+            return "fights/\(id)"
             
         case .profile:
-            return "/profile"
+            return "profile"
         case .updateProfile:
-            return "/profile"
+            return "profile"
         case .uploadProfileImage:
-            return "/profile/image"
+            return "profile/image"
+            
+        case .initiateMonthlyFee:
+            return "membership-payments/initiate-monthly-fee"
             
         case .notifications:
-            return "/notifications"
+            return "notifications"
         case .markNotificationRead(let id):
-            return "/notifications/\(id)/read"
+            return "notifications/\(id)/read"
+        case .deleteNotification(let id):
+            return "notifications/\(id)"
+        case .registerDeviceToken:
+            return "notifications/register-token"
             
         case .qrCode:
-            return "/qr-code"
+            return "qr-code"
         }
     }
     
     var method: HTTPMethod {
         switch self {
-        case .login, .verifyOTP, .createTraining, .createFight, .uploadProfileImage:
+        case .login, .verifyOTP, .createTraining, .createFight, .uploadProfileImage, .registerDeviceToken, .initiateMonthlyFee:
             return .post
         case .updateTraining, .updateFight, .updateProfile:
             return .put
-        case .deleteTraining, .deleteFight:
+        case .deleteTraining, .deleteFight, .deleteNotification:
             return .delete
         case .markNotificationRead:
             return .patch
@@ -127,11 +138,11 @@ enum APIEndpoint: Endpoint {
         case .training:
             return nil
             
-        case .createTraining(let training):
-            return training
+        case .createTraining:
+            return nil
             
-        case .updateTraining(let training):
-            return training
+        case .updateTraining:
+            return nil
             
         case .deleteTraining:
             return nil
@@ -142,11 +153,11 @@ enum APIEndpoint: Endpoint {
         case .fight:
             return nil
             
-        case .createFight(let fight):
-            return fight
+        case .createFight:
+            return nil
             
-        case .updateFight(let fight):
-            return fight 
+        case .updateFight:
+            return nil 
             
         case .deleteFight:
             return nil
@@ -154,17 +165,26 @@ enum APIEndpoint: Endpoint {
         case .profile:
             return nil
             
-        case .updateProfile(let profile):
-            return profile // Assuming `Profile` conforms to `Encodable`
+        case .updateProfile:
+            return nil
             
         case .uploadProfileImage(let imageData):
             return ["image": imageData.base64EncodedString()] // Sending image as base64-encoded string
+            
+        case .initiateMonthlyFee:
+            return nil
             
         case .notifications:
             return nil
             
         case .markNotificationRead:
             return nil
+            
+        case .deleteNotification:
+            return nil
+            
+        case .registerDeviceToken(let token):
+            return ["token": token]
             
         case .qrCode:
             return nil

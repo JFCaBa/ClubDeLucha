@@ -19,31 +19,57 @@ struct PhoneLoginView: View {
     var body: some View {
         NavigationStack {
             VStack(spacing: 30) {
-                Image("club_logo")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: UIScreen.main.bounds.width * 0.6)
-                    .padding(.top, 50)
+                // Logo with fallback
+                if let _ = UIImage(named: "club_logo") {
+                    Image("club_logo")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: UIScreen.main.bounds.width * 0.6)
+                        .padding(.top, 50)
+                } else {
+                    // Fallback if image is missing
+                    Image(systemName: "figure.boxing")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: UIScreen.main.bounds.width * 0.4)
+                        .foregroundStyle(.blue)
+                        .padding(.top, 50)
+                }
                 
-                Text("Enter your phone number".localised)
-                    .font(.title2)
-                    .fontWeight(.medium)
-                
-                TextField("Phone Number".localised, text: $phoneNumber)
-                    .keyboardType(.phonePad)
-                    .textFieldStyle(CustomTextFieldStyle())
-                    .padding(.horizontal)
+                if !viewModel.isOTPSent {
+                    Text("Enter your phone number".localised)
+                        .font(.title2)
+                        .fontWeight(.medium)
+                    
+                    TextField("Phone Number".localised, text: $viewModel.phoneNumber)
+                        .keyboardType(.phonePad)
+                        .textFieldStyle(CustomTextFieldStyle())
+                        .padding(.horizontal)
+                } else {
+                    Text("Enter the verification code".localised)
+                        .font(.title2)
+                        .fontWeight(.medium)
+                    
+                    TextField("Verification Code".localised, text: $viewModel.otpCode)
+                        .keyboardType(.numberPad)
+                        .textFieldStyle(CustomTextFieldStyle())
+                        .padding(.horizontal)
+                }
                 
                 Spacer()
                 
                 Button(action: {
-                    viewModel.login(phoneNumber: phoneNumber)
+                    if !viewModel.isOTPSent {
+                        viewModel.login()
+                    } else {
+                        viewModel.verify()
+                    }
                 }) {
                     if viewModel.isLoading {
                         ProgressView()
                             .tint(.white)
                     } else {
-                        Text("Login")
+                        Text(viewModel.isOTPSent ? "Verify" : "Login")
                             .font(.headline)
                     }
                 }
@@ -55,6 +81,10 @@ struct PhoneLoginView: View {
                 .disabled(viewModel.isLoading)
                 .padding(.horizontal)
                 .padding(.bottom, 20)
+            }
+            .background(Color(.systemBackground))
+            .onAppear {
+                print("✅ PhoneLoginView appeared")
             }
             .onChange(of: viewModel.isAuthenticated, { oldValue, newValue in
                 if newValue {

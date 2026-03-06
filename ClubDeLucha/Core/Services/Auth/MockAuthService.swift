@@ -22,4 +22,15 @@ final class MockAuthService: AuthServiceProtocol {
         }
         .eraseToAnyPublisher()
     }
+    
+    func verifyOTP(phoneNumber: String, code: String) -> AnyPublisher<Void, Error> {
+        Future { promise in
+            if self.shouldSucceed {
+                promise(.success(()))
+            } else {
+                promise(.failure(NSError(domain: "", code: -1, userInfo: [NSLocalizedDescriptionKey: "Invalid OTP code"])))
+            }
+        }
+        .eraseToAnyPublisher()
+    }
 }

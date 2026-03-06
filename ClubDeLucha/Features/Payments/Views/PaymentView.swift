@@ -28,6 +28,29 @@ struct PaymentsView: View {
         .task {
             await viewModel.fetchSubscription()
         }
+        .sheet(isPresented: $viewModel.showPaymentSheet) {
+            if let paymentInfo = viewModel.paymentInfo {
+                NavigationStack {
+                    RedsysWebView(paymentInfo: paymentInfo) { success in
+                        viewModel.showPaymentSheet = false
+                        if success {
+                            Task {
+                                await viewModel.fetchSubscription()
+                            }
+                        }
+                    }
+                    .navigationTitle("Secure Payment")
+                    .navigationBarTitleDisplayMode(.inline)
+                    .toolbar {
+                        ToolbarItem(placement: .cancellationAction) {
+                            Button("Close") {
+                                viewModel.showPaymentSheet = false
+                            }
+                        }
+                    }
+                }
+            }
+        }
     }
     
     private func subscriptionCard(_ subscription: Subscription) -> some View {

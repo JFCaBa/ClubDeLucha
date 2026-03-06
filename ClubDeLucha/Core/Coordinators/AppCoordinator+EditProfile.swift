@@ -11,6 +11,6 @@ import SwiftUI
 @MainActor
 extension AppCoordinator {
     func handleEditProfile() -> EditProfileView {
-        EditProfileView(viewModel: EditProfileViewModel(profileService: ProfileService()))
+        EditProfileView(viewModel: DependencyContainer.shared.makeEditProfileViewModel())
     }
 }

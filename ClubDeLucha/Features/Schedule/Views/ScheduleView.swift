@@ -9,8 +9,8 @@
 import SwiftUI
 
 struct ScheduleView: View {
-    @StateObject private var viewModel = ScheduleViewModel()
-    @Environment(\.calendar) var calendar
+    @StateObject private var viewModel = ScheduleViewModel(trainingService: DependencyContainer.shared.makeTrainingService())
+    private let calendar = Calendar.current
     
     var body: some View {
             VStack(spacing: 0) {

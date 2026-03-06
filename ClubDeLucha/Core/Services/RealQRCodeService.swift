@@ -9,13 +9,13 @@
 import Foundation
 
 final class RealQRCodeService: QRCodeServiceProtocol {
-    private let apiClient: APIClient
+    private let apiService: APIServiceProtocol
     
-    init(apiClient: APIClient = APIClient()) {
-        self.apiClient = apiClient
+    init(apiService: APIServiceProtocol) {
+        self.apiService = apiService
     }
     
     func fetchQRCode() async throws -> QRCode {
-        try await apiClient.request(.fetchQRCode)
+        try await apiService.request(.fetchQRCode)
     }
 }

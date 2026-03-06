@@ -17,16 +17,29 @@ final class EditProfileViewModel: ObservableObject {
     @Published var error: String?
     
     private let profileService: ProfileServiceProtocol
+    private let apiService: APIServiceProtocol
+    private var profileId: String = ""
     
-    init(profileService: ProfileServiceProtocol) {
+    init(profileService: ProfileServiceProtocol, apiService: APIServiceProtocol) {
         self.profileService = profileService
-        fetchProfile()
+        self.apiService = apiService
+        Task {
+            await fetchProfile()
+        }
     }
     
-    private func fetchProfile() {
-        name = "John Doe"
-        location = "Madrid, Spain"
-        weight = "80"
+    private func fetchProfile() async {
+        isLoading = true
+        do {
+            let profile: Profile = try await apiService.request(.profile)
+            self.profileId = profile.id
+            self.name = profile.name
+            self.location = profile.location
+            self.weight = String(format: "%.1f", profile.weight)
+        } catch {
+            self.error = error.localizedDescription
+        }
+        isLoading = false
     }
     
     func saveProfile() async {
@@ -35,7 +48,7 @@ final class EditProfileViewModel: ObservableObject {
         
         do {
             let profile = Profile(
-                id: "1",
+                id: profileId,
                 name: name,
                 location: location,
                 weight: Double(weight) ?? 0,

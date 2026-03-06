@@ -11,15 +11,22 @@ import Foundation
 @MainActor
 final class HomeViewModel: ObservableObject {
     @Published private(set) var qrCode: QRCode?
+    @Published private(set) var upcomingFights: [Fight] = []
     @Published private(set) var isLoading = false
     @Published var error: String?
     
     private let qrCodeService: QRCodeServiceProtocol
+    private let fightService: FightServiceProtocol
     private var refreshTask: Task<Void, Never>?
     
-    init(qrCodeService: QRCodeServiceProtocol) {
+    init(qrCodeService: QRCodeServiceProtocol, fightService: FightServiceProtocol) {
         self.qrCodeService = qrCodeService
+        self.fightService = fightService
         startQRCodeRefresh()
+        
+        Task {
+            await fetchFights()
+        }
     }
     
     func startQRCodeRefresh() {
@@ -44,6 +51,14 @@ final class HomeViewModel: ObservableObject {
         }
         
         isLoading = false
+    }
+
+    func fetchFights() async {
+        do {
+            upcomingFights = try await fightService.fetchFights()
+        } catch {
+            self.error = error.localizedDescription
+        }
     }
     
     deinit {

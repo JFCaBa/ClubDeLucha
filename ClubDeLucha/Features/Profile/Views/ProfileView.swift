@@ -9,6 +9,7 @@
 import SwiftUI
 
 struct ProfileView: View {
+    @StateObject private var viewModel = DependencyContainer.shared.makeProfileViewModel()
     @State private var showLogoutConfirmation = false
     @EnvironmentObject private var coordinator: AppCoordinator
     
@@ -19,7 +20,12 @@ struct ProfileView: View {
     
     var body: some View {
         VStack(spacing: 0) {
-            profileHeader
+            if viewModel.isLoading {
+                ProgressView()
+                    .padding()
+            } else if let profile = viewModel.profile {
+                profileHeader(profile)
+            }
             Spacer()
             menuList
         }
@@ -27,7 +33,7 @@ struct ProfileView: View {
         .navigationTitle("Profile".localised)
     }
     
-    private var profileHeader: some View {
+    private func profileHeader(_ profile: Profile) -> some View {
         HStack(spacing: 16) {
             Image(systemName: "person.fill")
                 .resizable()
@@ -36,16 +42,17 @@ struct ProfileView: View {
                 .clipped()
             
             VStack(alignment: .leading, spacing: 4) {
-                Text("John Doe".localised)
+                Text(profile.name)
                     .font(.title2)
                     .bold()
-                Text("Madrid, Spain")
+                Text(profile.location)
                     .foregroundColor(.gray)
             }
             
             Spacer()
         }
         .padding(.vertical, 8)
+        .padding(.horizontal)
     }
     
     private func menuRow(_ item: MenuItem) -> some View {

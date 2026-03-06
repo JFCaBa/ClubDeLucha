@@ -17,12 +17,12 @@ struct Training: Codable, Identifiable {
     let endTime: Date
     let type: TrainingType
     
-    enum TrainingType: Codable {
-        case gi
-        case noGi
-        case juniors
-        case women
-        case allLevels
+    enum TrainingType: String, Codable {
+        case gi = "gi"
+        case noGi = "no_gi"
+        case juniors = "juniors"
+        case women = "women"
+        case allLevels = "all_levels"
         
         var title: String {
             switch self {

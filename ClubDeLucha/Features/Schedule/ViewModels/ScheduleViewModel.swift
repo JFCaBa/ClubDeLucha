@@ -10,10 +10,19 @@ import Foundation
 
 @MainActor
 final class ScheduleViewModel: ObservableObject {
-    @Published var selectedDate: Date = Date()
+    @Published var selectedDate: Date = Date() {
+        didSet {
+            Task {
+                await fetchTrainings()
+            }
+        }
+    }
     @Published var calendarState: CalendarState = .collapsed
     @Published private(set) var trainingsForSelectedDate: [Training] = []
+    @Published var isLoading = false
+    @Published var error: String?
     
+    private let trainingService: TrainingServiceProtocol
     private let calendar = Calendar.current
     private let dateFormatter: DateFormatter = {
         let formatter = DateFormatter()
@@ -21,8 +30,11 @@ final class ScheduleViewModel: ObservableObject {
         return formatter
     }()
     
-    init() {
-        fetchTrainings()
+    init(trainingService: TrainingServiceProtocol) {
+        self.trainingService = trainingService
+        Task {
+            await fetchTrainings()
+        }
     }
     
     var formattedSelectedDate: String {
@@ -78,23 +90,16 @@ final class ScheduleViewModel: ObservableObject {
         selectedDate = calendar.date(byAdding: .month, value: 1, to: selectedDate) ?? selectedDate
     }
     
-    private func fetchTrainings() {
-        // Mock data
-        let mockTrainings: [Training] = [
-            Training(id: "1", title: "Gi".localised, trainer: "Stanley Barbosa", location: "C.L. Massanassa",
-                    startTime: Date().addingTimeInterval(9 * 3600 + 30 * 60),
-                    endTime: Date().addingTimeInterval(10 * 3600 + 30 * 60),
-                    type: .gi),
-            Training(id: "2", title: "No-Gi".localised, trainer: "German", location: "C.L. Massanassa",
-                    startTime: Date().addingTimeInterval(16 * 3600),
-                    endTime: Date().addingTimeInterval(17 * 3600),
-                    type: .noGi),
-            Training(id: "3", title: "Women".localised, trainer: "Paula", location: "C.L. Massanassa",
-                    startTime: Date().addingTimeInterval(16 * 3600),
-                    endTime: Date().addingTimeInterval(17 * 3600),
-                    type: .women),
-        ]
-        trainingsForSelectedDate = mockTrainings
+    private func fetchTrainings() async {
+        isLoading = true
+        error = nil
+        do {
+            trainingsForSelectedDate = try await trainingService.fetchTrainings(for: selectedDate)
+        } catch {
+            self.error = error.localizedDescription
+            trainingsForSelectedDate = []
+        }
+        isLoading = false
     }
 }
 
@@ -103,11 +108,9 @@ final class ScheduleViewModel: ObservableObject {
 extension ScheduleViewModel {
     func nextDay() {
         selectedDate = calendar.date(byAdding: .day, value: 1, to: selectedDate) ?? selectedDate
-        fetchTrainings()
     }
     
     func previousDay() {
         selectedDate = calendar.date(byAdding: .day, value: -1, to: selectedDate) ?? selectedDate
-        fetchTrainings()
     }
 }

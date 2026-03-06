@@ -13,6 +13,10 @@ struct TokenResponse: Codable {
     let refreshToken: String
 }
 
+struct LoginResponse: Codable {
+    let token: String
+}
+
 protocol TokenManaging {
     var accessToken: String? { get }
     var refreshToken: String? { get }

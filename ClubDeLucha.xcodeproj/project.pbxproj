@@ -7,6 +7,30 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		82144DEF2F5B158F0007FD11 /* AppDelegate 2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DEE2F5B158F0007FD11 /* AppDelegate 2.swift */; };
+		82144DF02F5B158F0007FD11 /* AppDelegate 2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DEE2F5B158F0007FD11 /* AppDelegate 2.swift */; };
+		82144DF12F5B158F0007FD11 /* AppDelegate 2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DEE2F5B158F0007FD11 /* AppDelegate 2.swift */; };
+		82144DF32F5B16110007FD11 /* FightServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DF22F5B16110007FD11 /* FightServiceProtocol.swift */; };
+		82144DF42F5B16110007FD11 /* FightServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DF22F5B16110007FD11 /* FightServiceProtocol.swift */; };
+		82144DF52F5B16110007FD11 /* FightServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DF22F5B16110007FD11 /* FightServiceProtocol.swift */; };
+		82144DF72F5B16190007FD11 /* TrainingServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DF62F5B16190007FD11 /* TrainingServiceProtocol.swift */; };
+		82144DF82F5B16190007FD11 /* TrainingServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DF62F5B16190007FD11 /* TrainingServiceProtocol.swift */; };
+		82144DF92F5B16190007FD11 /* TrainingServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DF62F5B16190007FD11 /* TrainingServiceProtocol.swift */; };
+		82144DFB2F5B16210007FD11 /* NotificationServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DFA2F5B16210007FD11 /* NotificationServiceProtocol.swift */; };
+		82144DFC2F5B16210007FD11 /* NotificationServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DFA2F5B16210007FD11 /* NotificationServiceProtocol.swift */; };
+		82144DFD2F5B16210007FD11 /* NotificationServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DFA2F5B16210007FD11 /* NotificationServiceProtocol.swift */; };
+		82144DFF2F5B16280007FD11 /* RedsysPaymentInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DFE2F5B16280007FD11 /* RedsysPaymentInfo.swift */; };
+		82144E002F5B16280007FD11 /* RedsysPaymentInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DFE2F5B16280007FD11 /* RedsysPaymentInfo.swift */; };
+		82144E012F5B16280007FD11 /* RedsysPaymentInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144DFE2F5B16280007FD11 /* RedsysPaymentInfo.swift */; };
+		82144E032F5B16320007FD11 /* RedsysWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144E022F5B16320007FD11 /* RedsysWebView.swift */; };
+		82144E042F5B16320007FD11 /* RedsysWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144E022F5B16320007FD11 /* RedsysWebView.swift */; };
+		82144E052F5B16320007FD11 /* RedsysWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144E022F5B16320007FD11 /* RedsysWebView.swift */; };
+		82144E072F5B16450007FD11 /* ProfileServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144E062F5B16450007FD11 /* ProfileServiceProtocol.swift */; };
+		82144E082F5B16450007FD11 /* ProfileServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144E062F5B16450007FD11 /* ProfileServiceProtocol.swift */; };
+		82144E092F5B16450007FD11 /* ProfileServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144E062F5B16450007FD11 /* ProfileServiceProtocol.swift */; };
+		82144E0B2F5B164C0007FD11 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144E0A2F5B164C0007FD11 /* ProfileViewModel.swift */; };
+		82144E0C2F5B164C0007FD11 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144E0A2F5B164C0007FD11 /* ProfileViewModel.swift */; };
+		82144E0D2F5B164C0007FD11 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82144E0A2F5B164C0007FD11 /* ProfileViewModel.swift */; };
 		82EB01A52CCF8AC000AA3E9A /* ClubDeLuchaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB01A42CCF8AC000AA3E9A /* ClubDeLuchaApp.swift */; };
 		82EB01A72CCF8AC000AA3E9A /* PhoneLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB01A62CCF8AC000AA3E9A /* PhoneLoginView.swift */; };
 		82EB01A92CCF8AC200AA3E9A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 82EB01A82CCF8AC200AA3E9A /* Assets.xcassets */; };
@@ -122,18 +146,9 @@
 		82EB02882CD0F5C100AA3E9A /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB02872CD0F5C100AA3E9A /* Profile.swift */; };
 		82EB02892CD0F5C100AA3E9A /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB02872CD0F5C100AA3E9A /* Profile.swift */; };
 		82EB028A2CD0F5C100AA3E9A /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB02872CD0F5C100AA3E9A /* Profile.swift */; };
-		82EB028C2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB028B2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift */; };
-		82EB028D2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB028B2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift */; };
-		82EB028E2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB028B2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift */; };
-		82EB02902CD0F5FE00AA3E9A /* ProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB028F2CD0F5FE00AA3E9A /* ProfileService.swift */; };
-		82EB02912CD0F5FE00AA3E9A /* ProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB028F2CD0F5FE00AA3E9A /* ProfileService.swift */; };
-		82EB02922CD0F5FE00AA3E9A /* ProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB028F2CD0F5FE00AA3E9A /* ProfileService.swift */; };
 		82EB02962CD0F62400AA3E9A /* AuthServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB02952CD0F62400AA3E9A /* AuthServiceProtocol.swift */; };
 		82EB02972CD0F62400AA3E9A /* AuthServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB02952CD0F62400AA3E9A /* AuthServiceProtocol.swift */; };
 		82EB02982CD0F62400AA3E9A /* AuthServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB02952CD0F62400AA3E9A /* AuthServiceProtocol.swift */; };
-		82EB029A2CD0F65500AA3E9A /* MockProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB02992CD0F65500AA3E9A /* MockProfileService.swift */; };
-		82EB029B2CD0F65500AA3E9A /* MockProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB02992CD0F65500AA3E9A /* MockProfileService.swift */; };
-		82EB029C2CD0F65500AA3E9A /* MockProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB02992CD0F65500AA3E9A /* MockProfileService.swift */; };
 		82EB029E2CD0F67400AA3E9A /* EditProfileTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB029D2CD0F67400AA3E9A /* EditProfileTest.swift */; };
 		82EB02A02CD0F6D800AA3E9A /* AppCoordinator+EditProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB029F2CD0F6D800AA3E9A /* AppCoordinator+EditProfile.swift */; };
 		82EB02A12CD0F6D800AA3E9A /* AppCoordinator+EditProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82EB029F2CD0F6D800AA3E9A /* AppCoordinator+EditProfile.swift */; };
@@ -235,6 +250,14 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		82144DEE2F5B158F0007FD11 /* AppDelegate 2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate 2.swift"; sourceTree = "<group>"; };
+		82144DF22F5B16110007FD11 /* FightServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FightServiceProtocol.swift; sourceTree = "<group>"; };
+		82144DF62F5B16190007FD11 /* TrainingServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingServiceProtocol.swift; sourceTree = "<group>"; };
+		82144DFA2F5B16210007FD11 /* NotificationServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationServiceProtocol.swift; sourceTree = "<group>"; };
+		82144DFE2F5B16280007FD11 /* RedsysPaymentInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedsysPaymentInfo.swift; sourceTree = "<group>"; };
+		82144E022F5B16320007FD11 /* RedsysWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedsysWebView.swift; sourceTree = "<group>"; };
+		82144E062F5B16450007FD11 /* ProfileServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileServiceProtocol.swift; sourceTree = "<group>"; };
+		82144E0A2F5B164C0007FD11 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
 		82EB01A12CCF8AC000AA3E9A /* ClubDeLucha.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClubDeLucha.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		82EB01A42CCF8AC000AA3E9A /* ClubDeLuchaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClubDeLuchaApp.swift; sourceTree = "<group>"; };
 		82EB01A62CCF8AC000AA3E9A /* PhoneLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneLoginView.swift; sourceTree = "<group>"; };
@@ -281,10 +304,7 @@
 		82EB027F2CD0F58800AA3E9A /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
 		82EB02832CD0F5A900AA3E9A /* EditProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileViewModel.swift; sourceTree = "<group>"; };
 		82EB02872CD0F5C100AA3E9A /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
-		82EB028B2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileServiceProtocol.swift; sourceTree = "<group>"; };
-		82EB028F2CD0F5FE00AA3E9A /* ProfileService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileService.swift; sourceTree = "<group>"; };
 		82EB02952CD0F62400AA3E9A /* AuthServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthServiceProtocol.swift; sourceTree = "<group>"; };
-		82EB02992CD0F65500AA3E9A /* MockProfileService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockProfileService.swift; sourceTree = "<group>"; };
 		82EB029D2CD0F67400AA3E9A /* EditProfileTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileTest.swift; sourceTree = "<group>"; };
 		82EB029F2CD0F6D800AA3E9A /* AppCoordinator+EditProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppCoordinator+EditProfile.swift"; sourceTree = "<group>"; };
 		82EB02A32CD0FC2800AA3E9A /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
@@ -404,6 +424,14 @@
 			children = (
 				82EB01A42CCF8AC000AA3E9A /* ClubDeLuchaApp.swift */,
 				82EB01E72CCF939100AA3E9A /* RootView.swift */,
+				82144DEE2F5B158F0007FD11 /* AppDelegate 2.swift */,
+				82144DF22F5B16110007FD11 /* FightServiceProtocol.swift */,
+				82144DF62F5B16190007FD11 /* TrainingServiceProtocol.swift */,
+				82144DFA2F5B16210007FD11 /* NotificationServiceProtocol.swift */,
+				82144DFE2F5B16280007FD11 /* RedsysPaymentInfo.swift */,
+				82144E022F5B16320007FD11 /* RedsysWebView.swift */,
+				82144E062F5B16450007FD11 /* ProfileServiceProtocol.swift */,
+				82144E0A2F5B164C0007FD11 /* ProfileViewModel.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -702,8 +730,6 @@
 		82EB02932CD0F60A00AA3E9A /* Profile */ = {
 			isa = PBXGroup;
 			children = (
-				82EB028F2CD0F5FE00AA3E9A /* ProfileService.swift */,
-				82EB02992CD0F65500AA3E9A /* MockProfileService.swift */,
 			);
 			path = Profile;
 			sourceTree = "<group>";
@@ -711,7 +737,6 @@
 		82EB02942CD0F61100AA3E9A /* Protocols */ = {
 			isa = PBXGroup;
 			children = (
-				82EB028B2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift */,
 				82EB02952CD0F62400AA3E9A /* AuthServiceProtocol.swift */,
 			);
 			path = Protocols;
@@ -944,7 +969,6 @@
 				82EB02802CD0F58800AA3E9A /* EditProfileView.swift in Sources */,
 				82EB02D72CD150D700AA3E9A /* APIEndpoint.swift in Sources */,
 				82EB03082CD5691D00AA3E9A /* EndpointProtocol.swift in Sources */,
-				82EB028C2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift in Sources */,
 				82EB02342CCFA76F00AA3E9A /* Notification.swift in Sources */,
 				82EB030C2CD5694400AA3E9A /* APIClient.swift in Sources */,
 				82EB02DF2CD1512500AA3E9A /* KeyChainProtocol.swift in Sources */,
@@ -953,9 +977,11 @@
 				82EB02EF2CD151B100AA3E9A /* APIServiceProtocol.swift in Sources */,
 				82EB01B12CCF8AC200AA3E9A /* ClubDeLucha.xcdatamodeld in Sources */,
 				82EB02B92CD0FF6400AA3E9A /* PaymentsViewModel.swift in Sources */,
-				82EB02902CD0F5FE00AA3E9A /* ProfileService.swift in Sources */,
 				82EB025F2CCFCEAA00AA3E9A /* QRCodeServiceProtocol.swift in Sources */,
+				82144E002F5B16280007FD11 /* RedsysPaymentInfo.swift in Sources */,
 				82EB023F2CCFA7C700AA3E9A /* NotificationsView.swift in Sources */,
+				82144DF82F5B16190007FD11 /* TrainingServiceProtocol.swift in Sources */,
+				82144E082F5B16450007FD11 /* ProfileServiceProtocol.swift in Sources */,
 				82EB02302CCFA37300AA3E9A /* TrainingRowView.swift in Sources */,
 				82EB03102CD5695F00AA3E9A /* APIError.swift in Sources */,
 				82EB026B2CCFCF2700AA3E9A /* Fight.swift in Sources */,
@@ -964,6 +990,7 @@
 				82EB02672CCFCF0A00AA3E9A /* QRCodeView.swift in Sources */,
 				82EB02732CD01A6900AA3E9A /* CalendarState.swift in Sources */,
 				82EB02442CCFA7F800AA3E9A /* NotificationRow.swift in Sources */,
+				82144DFB2F5B16210007FD11 /* NotificationServiceProtocol.swift in Sources */,
 				82EB01F42CCF943E00AA3E9A /* AppCoordinator.swift in Sources */,
 				82EB02E72CD1517800AA3E9A /* APIService+Methods.swift in Sources */,
 				82EB02CD2CD14EB200AA3E9A /* Keychain.swift in Sources */,
@@ -976,13 +1003,16 @@
 				82EB02082CCF95B400AA3E9A /* ProfileView.swift in Sources */,
 				82EB02AA2CD0FC4D00AA3E9A /* SettingsView.swift in Sources */,
 				82EB02242CCFA2E400AA3E9A /* Event.swift in Sources */,
+				82144E0D2F5B164C0007FD11 /* ProfileViewModel.swift in Sources */,
 				82EB02C22CD142E500AA3E9A /* Mocks.swift in Sources */,
 				82EB02C82CD14E8100AA3E9A /* APIService.swift in Sources */,
 				82EB01E82CCF939100AA3E9A /* RootView.swift in Sources */,
 				82EB025A2CCFCE7200AA3E9A /* QRCodeService.swift in Sources */,
 				82EB02EB2CD1518F00AA3E9A /* APIService+Configuration.swift in Sources */,
+				82144DF52F5B16110007FD11 /* FightServiceProtocol.swift in Sources */,
 				82EB03042CD568AC00AA3E9A /* RealQRCodeService.swift in Sources */,
 				82EB026F2CCFCF3B00AA3E9A /* FightRowView.swift in Sources */,
+				82144E032F5B16320007FD11 /* RedsysWebView.swift in Sources */,
 				82EB02882CD0F5C100AA3E9A /* Profile.swift in Sources */,
 				82EB02002CCF94C100AA3E9A /* MainTabViewModel.swift in Sources */,
 				82EB02E32CD1515800AA3E9A /* APIService+Errors.swift in Sources */,
@@ -990,13 +1020,13 @@
 				82EB023A2CCFA7A700AA3E9A /* NotificationsViewModel.swift in Sources */,
 				82EB02842CD0F5A900AA3E9A /* EditProfileViewModel.swift in Sources */,
 				82EB02FC2CD5686D00AA3E9A /* EmptyResponse.swift in Sources */,
-				82EB029A2CD0F65500AA3E9A /* MockProfileService.swift in Sources */,
 				82EB01E02CCF8F1D00AA3E9A /* PhoneLoginViewModel.swift in Sources */,
 				82EB022C2CCFA34300AA3E9A /* ScheduleViewModel.swift in Sources */,
 				82EB03002CD5688C00AA3E9A /* RealAuthService.swift in Sources */,
 				82EB02552CCFCE4800AA3E9A /* QRCode.swift in Sources */,
 				82EB02BE2CD0FFA200AA3E9A /* PaymentView.swift in Sources */,
 				82EB024A2CCFCA3D00AA3E9A /* String+Localised.swift in Sources */,
+				82144DF02F5B158F0007FD11 /* AppDelegate 2.swift in Sources */,
 				82EB02F32CD151EA00AA3E9A /* APIService+Empty.swift in Sources */,
 				82EB02632CCFCED800AA3E9A /* HomeViewModel.swift in Sources */,
 				82EB02962CD0F62400AA3E9A /* AuthServiceProtocol.swift in Sources */,
@@ -1021,6 +1051,7 @@
 				82EB02D42CD14FFF00AA3E9A /* Persistence.swift in Sources */,
 				82EB01E92CCF939100AA3E9A /* RootView.swift in Sources */,
 				82EB01E52CCF8FBF00AA3E9A /* AuthService.swift in Sources */,
+				82144DF32F5B16110007FD11 /* FightServiceProtocol.swift in Sources */,
 				82EB03092CD5691D00AA3E9A /* EndpointProtocol.swift in Sources */,
 				82EB02B52CD0FF1E00AA3E9A /* Subscription.swift in Sources */,
 				82EB01ED2CCF93B900AA3E9A /* CoordinatorProtocol.swift in Sources */,
@@ -1028,6 +1059,7 @@
 				82EB02092CCF95B400AA3E9A /* ProfileView.swift in Sources */,
 				82EB02562CCFCE4800AA3E9A /* QRCode.swift in Sources */,
 				82EB027C2CD0E5CB00AA3E9A /* StatItem.swift in Sources */,
+				82144DEF2F5B158F0007FD11 /* AppDelegate 2.swift in Sources */,
 				82EB02402CCFA7C700AA3E9A /* NotificationsView.swift in Sources */,
 				82EB023B2CCFA7A700AA3E9A /* NotificationsViewModel.swift in Sources */,
 				82EB02D82CD150D700AA3E9A /* APIEndpoint.swift in Sources */,
@@ -1035,13 +1067,14 @@
 				82EB01BB2CCF8AC200AA3E9A /* ClubDeLuchaTests.swift in Sources */,
 				82EB02642CCFCED800AA3E9A /* HomeViewModel.swift in Sources */,
 				82EB02012CCF94C200AA3E9A /* MainTabViewModel.swift in Sources */,
+				82144DFF2F5B16280007FD11 /* RedsysPaymentInfo.swift in Sources */,
+				82144DF92F5B16190007FD11 /* TrainingServiceProtocol.swift in Sources */,
 				82EB024B2CCFCA3D00AA3E9A /* String+Localised.swift in Sources */,
 				82EB02782CD0E5AC00AA3E9A /* MenuItem.swift in Sources */,
 				82EB02CE2CD14EB200AA3E9A /* Keychain.swift in Sources */,
 				82EB02A52CD0FC2800AA3E9A /* SettingsViewModel.swift in Sources */,
 				82EB03012CD5688C00AA3E9A /* RealAuthService.swift in Sources */,
 				82EB02E02CD1512500AA3E9A /* KeyChainProtocol.swift in Sources */,
-				82EB029B2CD0F65500AA3E9A /* MockProfileService.swift in Sources */,
 				82EB03052CD568AC00AA3E9A /* RealQRCodeService.swift in Sources */,
 				82EB02EC2CD1518F00AA3E9A /* APIService+Configuration.swift in Sources */,
 				82EB029E2CD0F67400AA3E9A /* EditProfileTest.swift in Sources */,
@@ -1049,11 +1082,11 @@
 				82EB02F42CD151EA00AA3E9A /* APIService+Empty.swift in Sources */,
 				82EB01E12CCF8F1E00AA3E9A /* PhoneLoginViewModel.swift in Sources */,
 				82EB02DC2CD150FF00AA3E9A /* APIService+Token.swift in Sources */,
-				82EB028D2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift in Sources */,
 				82EB02F92CD5681600AA3E9A /* DependencyContainer.swift in Sources */,
 				82EB02AB2CD0FC4D00AA3E9A /* SettingsView.swift in Sources */,
 				82EB03112CD5695F00AA3E9A /* APIError.swift in Sources */,
 				82EB02742CD01A6900AA3E9A /* CalendarState.swift in Sources */,
+				82144DFC2F5B16210007FD11 /* NotificationServiceProtocol.swift in Sources */,
 				82EB02C32CD142E500AA3E9A /* Mocks.swift in Sources */,
 				82EB02C92CD14E8100AA3E9A /* APIService.swift in Sources */,
 				82EB02812CD0F58800AA3E9A /* EditProfileView.swift in Sources */,
@@ -1061,12 +1094,15 @@
 				82EB01F12CCF93D300AA3E9A /* MockAuthService.swift in Sources */,
 				82EB01F92CCF948D00AA3E9A /* MainTabView.swift in Sources */,
 				82EB024E2CCFCB6D00AA3E9A /* PhoneLoginView.swift in Sources */,
+				82144E052F5B16320007FD11 /* RedsysWebView.swift in Sources */,
 				82EB030D2CD5694400AA3E9A /* APIClient.swift in Sources */,
 				82EB01F52CCF943E00AA3E9A /* AppCoordinator.swift in Sources */,
 				82EB02B02CD0FD2D00AA3E9A /* AppCoordinator+Settings.swift in Sources */,
 				82EB02052CCF95A100AA3E9A /* ScheduleView.swift in Sources */,
 				82EB02702CCFCF3B00AA3E9A /* FightRowView.swift in Sources */,
 				82EB02892CD0F5C100AA3E9A /* Profile.swift in Sources */,
+				82144E0C2F5B164C0007FD11 /* ProfileViewModel.swift in Sources */,
+				82144E092F5B16450007FD11 /* ProfileServiceProtocol.swift in Sources */,
 				82EB025B2CCFCE7200AA3E9A /* QRCodeService.swift in Sources */,
 				82EB026C2CCFCF2700AA3E9A /* Fight.swift in Sources */,
 				82EB02452CCFA7F800AA3E9A /* NotificationRow.swift in Sources */,
@@ -1075,7 +1111,6 @@
 				82EB02972CD0F62400AA3E9A /* AuthServiceProtocol.swift in Sources */,
 				82EB022D2CCFA34300AA3E9A /* ScheduleViewModel.swift in Sources */,
 				82EB02682CCFCF0A00AA3E9A /* QRCodeView.swift in Sources */,
-				82EB02912CD0F5FE00AA3E9A /* ProfileService.swift in Sources */,
 				82EB02252CCFA2E400AA3E9A /* Event.swift in Sources */,
 				82EB02FD2CD5686D00AA3E9A /* EmptyResponse.swift in Sources */,
 				82EB02852CD0F5A900AA3E9A /* EditProfileViewModel.swift in Sources */,
@@ -1092,17 +1127,17 @@
 			files = (
 				82EB02822CD0F58800AA3E9A /* EditProfileView.swift in Sources */,
 				82EB02E52CD1515800AA3E9A /* APIService+Errors.swift in Sources */,
-				82EB028E2CD0F5E900AA3E9A /* ProfileServiceProtocol.swift in Sources */,
 				82EB02D52CD1500000AA3E9A /* Persistence.swift in Sources */,
 				82EB02022CCF94C200AA3E9A /* MainTabViewModel.swift in Sources */,
 				82EB020A2CCF95B400AA3E9A /* ProfileView.swift in Sources */,
+				82144DF42F5B16110007FD11 /* FightServiceProtocol.swift in Sources */,
 				82EB030A2CD5691D00AA3E9A /* EndpointProtocol.swift in Sources */,
 				82EB02B62CD0FF1E00AA3E9A /* Subscription.swift in Sources */,
 				82EB01FA2CCF948D00AA3E9A /* MainTabView.swift in Sources */,
 				82EB02BB2CD0FF6400AA3E9A /* PaymentsViewModel.swift in Sources */,
-				82EB02922CD0F5FE00AA3E9A /* ProfileService.swift in Sources */,
 				82EB02612CCFCEAA00AA3E9A /* QRCodeServiceProtocol.swift in Sources */,
 				82EB01F22CCF93D300AA3E9A /* MockAuthService.swift in Sources */,
+				82144DF12F5B158F0007FD11 /* AppDelegate 2.swift in Sources */,
 				82EB02482CCFB1E200AA3E9A /* ClubDeLuchaApp.swift in Sources */,
 				82EB026D2CCFCF2700AA3E9A /* Fight.swift in Sources */,
 				82EB02D92CD150D700AA3E9A /* APIEndpoint.swift in Sources */,
@@ -1110,6 +1145,8 @@
 				82EB024F2CCFCB6D00AA3E9A /* PhoneLoginView.swift in Sources */,
 				82EB02692CCFCF0A00AA3E9A /* QRCodeView.swift in Sources */,
 				82EB02752CD01A6900AA3E9A /* CalendarState.swift in Sources */,
+				82144E012F5B16280007FD11 /* RedsysPaymentInfo.swift in Sources */,
+				82144DF72F5B16190007FD11 /* TrainingServiceProtocol.swift in Sources */,
 				82EB022A2CCFA30D00AA3E9A /* Training.swift in Sources */,
 				82EB01C52CCF8AC200AA3E9A /* ClubDeLuchaUITests.swift in Sources */,
 				82EB02CF2CD14EB200AA3E9A /* Keychain.swift in Sources */,
@@ -1129,6 +1166,7 @@
 				82EB02AC2CD0FC4D00AA3E9A /* SettingsView.swift in Sources */,
 				82EB03122CD5695F00AA3E9A /* APIError.swift in Sources */,
 				82EB02412CCFA7C700AA3E9A /* NotificationsView.swift in Sources */,
+				82144DFD2F5B16210007FD11 /* NotificationServiceProtocol.swift in Sources */,
 				82EB02C42CD142E500AA3E9A /* Mocks.swift in Sources */,
 				82EB02CA2CD14E8100AA3E9A /* APIService.swift in Sources */,
 				82EB02462CCFA7F800AA3E9A /* NotificationRow.swift in Sources */,
@@ -1136,12 +1174,14 @@
 				82EB025C2CCFCE7200AA3E9A /* QRCodeService.swift in Sources */,
 				82EB02712CCFCF3B00AA3E9A /* FightRowView.swift in Sources */,
 				82EB028A2CD0F5C100AA3E9A /* Profile.swift in Sources */,
+				82144E042F5B16320007FD11 /* RedsysWebView.swift in Sources */,
 				82EB030E2CD5694400AA3E9A /* APIClient.swift in Sources */,
 				82EB01EE2CCF93B900AA3E9A /* CoordinatorProtocol.swift in Sources */,
 				82EB02B12CD0FD2D00AA3E9A /* AppCoordinator+Settings.swift in Sources */,
 				82EB024C2CCFCA3D00AA3E9A /* String+Localised.swift in Sources */,
 				82EB02862CD0F5A900AA3E9A /* EditProfileViewModel.swift in Sources */,
-				82EB029C2CD0F65500AA3E9A /* MockProfileService.swift in Sources */,
+				82144E0B2F5B164C0007FD11 /* ProfileViewModel.swift in Sources */,
+				82144E072F5B16450007FD11 /* ProfileServiceProtocol.swift in Sources */,
 				82EB01F62CCF943E00AA3E9A /* AppCoordinator.swift in Sources */,
 				82EB02362CCFA76F00AA3E9A /* Notification.swift in Sources */,
 				82EB02572CCFCE4800AA3E9A /* QRCode.swift in Sources */,

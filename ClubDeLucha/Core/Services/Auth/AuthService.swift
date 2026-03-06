@@ -24,4 +24,17 @@ final class AuthService: AuthServiceProtocol {
         }
         .eraseToAnyPublisher()
     }
+
+    func verifyOTP(phoneNumber: String, code: String) -> AnyPublisher<Void, Error> {
+        Future { promise in
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+                if code == "123456" {
+                    promise(.success(()))
+                } else {
+                    promise(.failure(NSError(domain: "", code: -1, userInfo: [NSLocalizedDescriptionKey: "Invalid OTP"])))
+                }
+            }
+        }
+        .eraseToAnyPublisher()
+    }
 }

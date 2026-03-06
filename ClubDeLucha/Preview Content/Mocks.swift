@@ -59,6 +59,12 @@ class PreviewAuthService: AuthServiceProtocol {
             .setFailureType(to: Error.self)
             .eraseToAnyPublisher()
     }
+    
+    func verifyOTP(phoneNumber: String, code: String) -> AnyPublisher<Void, Error> {
+        Just(())
+            .setFailureType(to: Error.self)
+            .eraseToAnyPublisher()
+    }
 }
 
 // MARK: - Environment Setup
